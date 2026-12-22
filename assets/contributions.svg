@@ -395,6 +395,7 @@ text{font-family:U,sans-serif;fill:#a8637f;font-size:14px;letter-spacing:-.01em}
 <rect class="c" style="animation-delay:918ms" x="1053" y="310" width="15" height="15" rx="4.5" fill="#d8427c"><title>13 on 2026-12-19</title></rect>
 <rect class="c" style="animation-delay:936ms" x="1072" y="196" width="15" height="15" rx="4.5" fill="#f4679a"><title>6 on 2026-12-20</title></rect>
 <rect class="c" style="animation-delay:936ms" x="1072" y="215" width="15" height="15" rx="4.5" fill="#ffe1eb"><title>0 on 2026-12-21</title></rect>
+<rect class="c" style="animation-delay:936ms" x="1072" y="234" width="15" height="15" rx="4.5" fill="#ffe1eb"><title>0 on 2026-12-22</title></rect>
 <text x="952" y="363" style="font-size:12px" text-anchor="end">Less</text>
 <rect x="962" y="351" width="15" height="15" rx="4.5" fill="#ffe1eb"/>
 <rect x="981" y="351" width="15" height="15" rx="4.5" fill="#ffc0d5"/>
